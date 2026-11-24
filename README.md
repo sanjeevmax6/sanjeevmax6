@@ -25,7 +25,7 @@
 const sanjeev = {
   experience: {
     areas: ["frontend", "backend", "machine learning", "agentic AI"],
-    organizations: ["Nokia", "Skillz"]
+    organizations: ["NYISO", "Nokia", "Skillz"]
   },
   stack: ["Python", "TypeScript / JavaScript", "C++", "React", "PostgreSQL", "AWS", "Terraform", "Docker"],
   principles: ["clarity before cleverness", "optimize for iteration and ownership", "measure real-world impact"]
