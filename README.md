@@ -24,10 +24,11 @@
 ```ts
 const sanjeev = {
   experience: {
-    areas: ["frontend", "backend", "machine learning", "agentic AI"],
+    areas: ["cloud infrastructure", "backend", "agentic AI", "frontend"],
+    current: "Software Engineer, Cloud Platform Engineering @ NYISO",
     organizations: ["NYISO", "Nokia", "Skillz"]
   },
-  stack: ["Python", "TypeScript / JavaScript", "C++", "React", "PostgreSQL", "AWS", "Terraform", "Docker"],
+  stack: ["Python", "TypeScript / JavaScript", "Go", "React", "PostgreSQL", "AWS", "Kubernetes", "Docker", "Terraform"],
   principles: ["clarity before cleverness", "optimize for iteration and ownership", "measure real-world impact"]
 };
 ```
