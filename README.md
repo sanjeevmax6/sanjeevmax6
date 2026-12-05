@@ -36,4 +36,4 @@ const sanjeev = {
 ---
 
 I believe new ideas make things better — after all, the microwave was invented by accident.  
-Have a cool idea? Email me at [sv8958@rit.edu](mailto:sv8958@rit.edu) or connect on LinkedIn.
+Have a cool idea? Email me at [sanjeevvijayakumar06@gmail.com](mailto:sanjeevvijayakumar06@gmail.com) or connect on LinkedIn.
